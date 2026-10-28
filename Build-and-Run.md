@@ -470,4 +470,3 @@ tmux attach -t chess_clients_1x1
 - [Графический стек](Graphical-Stack) — `winit` + `tiny-skia` + `softbuffer`
 - [Архитектура](Architecture) — разделение ответственности сервер/клиент
 - [Режимы игры](Game-Modes) — duel, classic_8x8, team_2v2
-- [Troubleshooting](Troubleshooting) — `sed -u`, `MAX_FRAME`, `NameTaken`, ...
