@@ -114,7 +114,7 @@ pub struct Hello {
 
 ## Ключевое решение: `History` отдельным сообщением
 
-**`History` не входит в `State`**. Это **осознанное** решение.
+**`History` не входит в `State`**. 
 
 `HistorySnapshot` содержит **полную доску** (16×10 = 160 клеток, ~15 КБ JSON) + `white_team` + `black_team` + `reserve` + `reincarnating`. Если пихать историю в **каждый** `State`:
 
