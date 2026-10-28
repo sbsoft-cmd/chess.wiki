@@ -404,8 +404,6 @@ cargo clippy --workspace --all-targets
 cargo fmt --all -- --check
 ```
 
-— **CI** **рекомендую** **добавить** (`clippy`, `fmt`) — **качество** кода.
-
 ## Troubleshooting
 
 | Проблема | Решение |
