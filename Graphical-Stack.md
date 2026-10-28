@@ -224,10 +224,6 @@ fn outline_params(color: Color, piece_type: PieceType) -> Option<([u8; 3], u32)>
 
 `add_outline_to_rgba` — **padding** + **расширение** каждого непрозрачного пикселя на `thickness` во **все** стороны + **оригинал** поверх. **Готово**.
 
-### «Своя» фигура — жёлтый контур
-
-Для 2×2: `board.get_owner(sq) == Some(my_seat)` → `pick_atlas_mine` → `pixmaps_mine` (жёлтый контур 2 px).
-
 ### Royal'ы (Prince / Princess)
 
 King × 0.7 / Queen × 0.7, без обводки. В 2×2 — **бессмертны**: при взятии уходят в **укрытие** (слот справа), возвращаются через **кулдаун**.
