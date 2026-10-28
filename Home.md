@@ -5,5 +5,3 @@
 - [Архитектура](Architecture)
 - [Режимы игры](Game-Modes)
 - [Сборка и запуск](Build-and-Run)
-- [Troubleshooting](Troubleshooting)
-- [Roadmap](Roadmap)
