@@ -419,4 +419,3 @@ pub enum Animation {
 - [Архитектура](Architecture) — разделение ответственности сервер/клиент
 - [Режимы игры](Game-Modes) — duel, classic_8x8, team_2v2
 - [Сборка и запуск](Build-and-Run) — `cargo run`, tmux-скрипты
-- [Troubleshooting](Troubleshooting) — `sed -u`, `MAX_FRAME`, `NameTaken`, ...
