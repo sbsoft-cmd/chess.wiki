@@ -10,7 +10,7 @@
 | **Duel Freestyle** | `duel_freestyle` | 2 | 10×10 | Случайная расстановка back rank |
 | **Classic 8×8** | `classic_8x8` | 2 | 8×8 | Классические шахматы, рокировка Фишера |
 | **Classic 8×8 Freestyle** | `classic_8x8_freestyle` | 2 | 8×8 | Случайная расстановка back rank (шахматы Фишера) |
-| **Team 2×2** | `team_2v2_*` | 4 | 16×10 | Два игрока в команде, Royal'ы (Prince/Princess), коронация |
+| **Team 2×2** | `team_2v2_*` | 4 | 16×10 | Два игрока в команде, Royal'ы (Prince/Prince), коронация |
 
 **Варианты** (`variant` в `Hello`): `"8x8"`, `"8x8-freestyle"`, `"10x10"`, `"10x10-freestyle"`, `"16x10"`.
 
@@ -108,7 +108,7 @@ if board.cols() >= 10 {
 
 Стандартная: `[Rook, Knight, Bishop, Queen, King, Bishop, Knight, Rook]`, пешки — ряд 1 и 6.
 
-**Фигуры**: только `King`, `Queen`, `Rook`, `Bishop`, `Knight`, `Pawn`. **Без** Eagle/Cheetah/Genie/Prince/Princess. **Запас** — **пуст** (drop **недоступен**). **Реинкарнация** — **не** работает.
+**Фигуры**: только `King`, `Queen`, `Rook`, `Bishop`, `Knight`, `Pawn`. **Без** Eagle/Cheetah/Genie/Prince/Prince. **Запас** — **пуст** (drop **недоступен**). **Реинкарнация** — **не** работает.
 
 ### Рокировка (Фишер)
 
@@ -159,10 +159,10 @@ if board.cols() >= 10 {
 
 | Seat | Ряд 0 (белые) / ряд 9 (чёрные) |
 |---|---|
-| **First** | `[Rook, Knight, Bishop, Eagle, Cheetah, Genie, Princess, Queen]` |
+| **First** | `[Rook, Knight, Bishop, Eagle, Cheetah, Genie, Prince, Queen]` |
 | **Second** | `[King, Prince, Genie, Cheetah, Eagle, Bishop, Knight, Rook]` |
 
-**Royal'ы**: `Prince` (P2) — у **Second**, `Princess` (P3) — у **First**. **Бессмертны** — при взятии уходят в **укрытие** (слот справа), возвращаются через **кулдаун**.
+**Royal'ы**: `Prince` (P2) — у **Second**, `Prince` (P3) — у **First**. **Бессмертны** — при взятии уходят в **укрытие** (слот справа), возвращаются через **кулдаун**.
 
 ### Очерёдность ходов
 
@@ -178,13 +178,13 @@ if board.cols() >= 10 {
 - **Если** Seat::First **выбыл** / **пропускает** / **должен вернуть Royal** — **Seat::Second** может ходить **сразу**.
 - **`max_moves = 1`**, если в команде **остался один** активный игрок.
 
-### Royal'ы (Prince / Princess)
+### Royal'ы  - они же Принцы(Prince)
 
 **Бессмертны**. При взятии:
 
-- `prince_hits += 1` / `princess_hits += 1`.
-- `prince_in_holding = true` / `princess_in_holding = true`.
-- `prince_cd = prince_hits` / `princess_cd = princess_hits` — **кулдаун** (сколько **своих** ходов **ждать**).
+- `prince_hits += 1` / `prince_hits += 1`.
+- `prince_in_holding = true` / `prince_in_holding = true`.
+- `prince_cd = prince_hits` / `prince_cd = prince_hits` — **кулдаун** (сколько **своих** ходов **ждать**).
 
 **Возврат** (`ReturnRoyal`):
 
@@ -198,7 +198,7 @@ if board.cols() >= 10 {
 
 ### Коронация
 
-**Royal** (Prince / Princess) на **последней** горизонтали **соперника** — **победа** команды.
+**Royal** (Prince / Prince) на **последней** горизонтали **соперника** — **победа** команды.
 
 - **Белые**: `to.row == 9`.
 - **Чёрные**: `to.row == 0`.
@@ -242,7 +242,7 @@ D ── AcceptDraw ────────────────────
 
 **Как** в `duel` — `Queen`, `Rook`, `Bishop`, `Knight`, `Eagle`, `Cheetah`, `Genie` (7 вариантов).
 
-**Royal'ы** — **не** превращаются (они **уже** Royal'ы). Пешка **не** может стать Prince/Princess.
+**Royal'ы** — **не** превращаются (они **уже** Royal'ы). Пешка **не** может стать Prince.
 
 ## Способы собрать команду 2×2
 
@@ -295,7 +295,7 @@ D ── AcceptDraw ────────────────────
 | Фигуры | 10×10 набор | Классика | 10×10 + Royal'ы |
 | Запас (drop) | ✅ Cheetah, Genie | ❌ | ❌ |
 | Реинкарнация пешек | ✅ | ❌ | ❌ |
-| Royal'ы | ❌ (только King) | ❌ (только King) | ✅ Prince / Princess |
+| Royal'ы | ❌ (только King) | ❌ (только King) | ✅ Prince / Prince |
 | Коронация | ❌ | ❌ | ✅ |
 | Рокировка | Обмен (путь свободен) | Фишер (K + R) | Обмен (путь свободен) |
 | Ничья | Однофазная | Однофазная | Двухфазная |
