@@ -272,4 +272,3 @@ cargo build --release -p chess_client_ui # только UI
 - [Графический стек](Graphical-Stack) — `winit` + `tiny-skia` + `softbuffer`
 - [Режимы игры](Game-Modes) — duel, classic_8x8, team_2v2
 - [Сборка и запуск](Build-and-Run) — `cargo run`, tmux-скрипты
-- [Troubleshooting](Troubleshooting) — `sed -u`, `MAX_FRAME`, `NameTaken`, ...
