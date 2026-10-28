@@ -323,4 +323,3 @@ D ── AcceptDraw ────────────────────
 - [Графический стек](Graphical-Stack) — `winit` + `tiny-skia` + `softbuffer`
 - [Архитектура](Architecture) — разделение ответственности сервер/клиент
 - [Сборка и запуск](Build-and-Run) — `cargo run`, tmux-скрипты
-- [Troubleshooting](Troubleshooting) — `sed -u`, `MAX_FRAME`, `NameTaken`, ...
